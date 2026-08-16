@@ -1,0 +1,318 @@
+//colores
+$rojo: #E6332A
+$gris: #282828
+
+//fuentes
+$fuente-primaria: 'Rangile'
+$fuente-secundaria: "Montserrat", serif
+
+//flex
+@mixin flex-center()
+    display: flex
+    justify-content: center
+    align-items: center
+
+@mixin flex-center-colunm()
+    display: flex
+    flex-flow: column
+    justify-content: center
+    align-items: center
+
+*
+    font-family: $fuente-primaria
+    color: white
+    font-weight: 300
+
+//html
+html
+    background-color: black
+    scroll-behavior: smooth
+
+body
+    @include flex-center-colunm()
+    align-items: center
+    @media (320px <= width <= 768px)
+        display: flex
+        flex-flow: column
+
+header
+    text-align: center
+    margin-bottom: 20px
+    img
+        width: 40%
+        margin: auto
+        margin-bottom: 20px
+    h1
+        font-size: 36px
+        display: flex
+        justify-content: center
+        height: 40px
+        span
+            color: $rojo
+    p
+        font-family: $fuente-secundaria
+        font-weight: bolder
+#vitrina-uno
+    .product
+        width: 100%
+        img
+            width: 90%
+            border-radius: 20px
+            margin: auto
+
+nav
+    padding: 10px
+    position: fixed
+    bottom: 10px
+    background-color: #202020
+    z-index: 9
+    display: flex
+    flex-flow: column
+    justify-content: center
+    align-items: center
+    align-items: center
+    border-radius: 20px
+    @include flex-center-colunm()
+    align-items: center
+    @media (min-width: 600px)
+        width: 25%
+    .nav-pricipal
+        @include flex-center()
+        gap: 30px
+        a
+            text-decoration: none
+            section
+                display: flex
+                flex-flow: column
+                justify-content: center
+                align-items: center
+                gap: 10px
+                img
+                    width: 50px
+                    object-fit: contain
+                @media (min-width: 600px)
+                    img
+                        width: 100px
+                p
+                    font-size: 1.2rem !important
+                    margin-top: -10px
+                    margin-bottom: 0
+        section
+            margin-bottom: 0px
+
+.nav-secundario
+    width: 90%
+    display: flex
+    gap: 20px
+    margin-top: 20px
+    margin-bottom: 20px
+    a
+        background-color: $rojo
+        display: flex
+        border-radius: 10px
+        width: 50%
+        justify-content: center
+        align-items: center
+        height: 50px
+        font-size: 1.2rem
+        text-decoration: none
+    img
+        width: 90%
+        border-radius: 20px
+.product
+    display: flex
+    align-items: center
+    justify-content: flex-start
+    gap: 10px
+    border-radius: 5px
+    width: 45%
+    flex-wrap: wrap
+    margin-bottom: 20px
+    img
+        border-radius: 20px
+        object-fit: contain
+        width: 100%
+    p
+        font-family: $fuente-secundaria
+        //background-color: $rojo
+        color: white
+        font-weight: 600
+        display: block
+        font-size: 1rem
+        border-radius: 8px
+        text-align: left
+        height: 50px
+        width: 80%
+        @media (min-width: 600px)
+            font-size: 2.3rem
+        &:nth-child(3)
+            color: white
+            padding: 0 0
+            font-size: 2rem !important
+            font-family: $fuente-primaria !important
+            font-weight: lighter
+            border-top: 2px solid red
+            padding-top: 10px
+            border-radius: 0
+
+//secciones
+section
+    margin-bottom: 20px
+    width: 100%
+    .titulo
+        width: 100%
+        font-size: 2.3rem
+        text-align: center
+        margin-bottom: 0
+        @media (min-width: 600px)
+            font-size: 3.3rem
+    .irAtodo
+        font-family: $fuente-primaria
+        text-align: center
+        background-color: $rojo
+        padding: 10px
+        width: -moz-fit-content
+        width: fit-content
+        margin: auto
+        font-size: 1.5rem
+        display: flex
+        text-decoration: none
+
+#listaProductos
+    margin-bottom: 20px
+    .masMenos
+        font-size: 48px !important
+        font-weight: 800
+
+#destacadoDulces,
+#destacadoSalados
+    margin-bottom: 20px
+    .product
+        width: 80%
+        display: flex
+        flex-flow: column
+        justify-content: center
+        align-items: center
+        margin: auto
+        p
+            font-size: 1.5rem !important
+            height: auto !important
+
+#promociones
+    width: 90%
+    border: 1px solid white
+    border-radius: 20px
+    margin: 20px auto
+    img
+        margin: 20px auto
+
+#destacados-dobles,
+#destacados-simple,
+#dulces,
+#destacadoDulces,
+#bebidas,
+#seccionDulce,
+#listaDulces,
+#seccionCafe,
+#seccionSalado,
+#destacadoSalado,
+#listaCafe,
+#listaBebidas,
+#listaDulces,
+#listaSalados,
+#listaTe,
+#otrosLiquidos
+    display: flex
+    flex-wrap: wrap
+    width: 100%
+    justify-content: center
+    align-items: flex-start
+    gap: 10px
+
+#destacados-simple
+    .product
+        @media (min-width: 600px)
+            width: 25%
+        p
+            font-size: 1rem
+            @media (min-width: 600px)
+                font-size: 2rem
+
+    @media (min-width: 600px)
+        gap: 40px !important
+
+#seccionCafe,
+#seccionDulce,
+#seccionSalado
+    .destacada
+        width: 90px
+        @media (min-width: 600px)
+            width: 180px
+
+#bebidas,
+#listasCafe,
+#listaBebidas,
+#listaCafe,
+#listaDulces,
+#listaSalados,
+#listaTe,
+#otrosLiquidos
+    gap: 20px
+    margin-bottom: 20px
+    .product
+        display: flex
+        justify-content: space-between
+        width: 90%
+        margin-bottom: 0 !important
+        gap: 20px
+        border-bottom: 1px dotted white
+        border-radius: 0
+        p
+            width: 48% !important
+            &:nth-child(2)
+                font-family: $fuente-primaria
+                letter-spacing: 2px
+                font-size: 1.5rem !important
+                width: 40% !important
+                text-align: right
+
+//acordeon
+#cartaCompleta
+    width: 100%
+    margin-bottom: 0
+    .titulo
+        margin-bottom: 0
+
+.accordion
+    width: 100%
+    padding: 0
+    li
+        list-style: none
+        margin: 0
+
+.accordion-trigger
+    border: 1px solid white
+    width: 90%
+    margin: auto
+    margin-bottom: 10px
+    border-radius: 10px
+    padding: 10px
+    display: flex
+    align-items: center
+    justify-content: space-between
+    height: 70px
+
+.accordion-trigger:hover
+    cursor: pointer
+    text-align: left
+
+footer
+    width: 100%
+    margin-bottom: 130px
+    @media (min-width: 600px)
+        margin-bottom: 170px
+    a
+        @include flex-center-colunm()
+    img
+        width: 60px
+        filter: invert(1)

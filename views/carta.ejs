@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Sabores & Aromas</title>
+    <link rel="icon" type="image/x-icon" href="/img/header/favicon.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,500&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos servidos desde la carpeta public/ -->
+    <link rel="stylesheet" href="/css/fuentes.css">
+    <link rel="stylesheet" href="/css/fudo.css">
+
+    <!-- OWL Carousel CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="/img/header/header-logo.webp" alt="Logo Sabores & Aromas"
+            onerror="this.src='https://placehold.co/100x100?text=Logo'">
+        <h1>sabores<span>&</span>aromas</h1>
+        <p>cafetería de especialidad</p>
+    </header>
+
+    <!-- Vitrina -->
+    <section style="margin-bottom: 0;">
+        <div id="vitrina-uno" class="owl-carousel owl-theme"></div>
+    </section>
+
+    <!-- Promociones -->
+    <section>
+        <div id="promociones" class="vitrina owl-carousel owl-theme">
+            <img src="/img/banner/frappuccino.webp" alt="Promo Frappuccino"
+                onerror="this.src='https://placehold.co/600x200?text=Promo+Frappuccino'">
+            <img src="/img/banner/promo-desayuno.webp" alt="Promo Desayuno"
+                onerror="this.src='https://placehold.co/600x200?text=Promo+Desayuno'">
+        </div>
+    </section>
+
+    <!-- Navegación Principal -->
+    <nav>
+        <div class="nav-pricipal">
+            <a href="#seccionCafe">
+                <section>
+                    <img src="/img/nav/cafe.webp" alt="Café" onerror="this.src='https://placehold.co/50x50?text=Cafe'">
+                    <p>Café</p>
+                </section>
+            </a>
+            <a href="#seccionDulce">
+                <section>
+                    <img src="/img/nav/dulces.webp" alt="Dulces"
+                        onerror="this.src='https://placehold.co/50x50?text=Dulces'">
+                    <p>Dulces</p>
+                </section>
+            </a>
+            <a href="#seccionSalado">
+                <section>
+                    <img src="/img/nav/salados.webp" alt="Salados"
+                        onerror="this.src='https://placehold.co/50x50?text=Salados'">
+                    <p>Salados</p>
+                </section>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Sección Café -->
+    <section id="seccionCafe">
+        <img class="destacada" src="/img/nav/cafe.webp" alt="Café"
+            onerror="this.src='https://placehold.co/50x50?text=Cafe'">
+        <h2 class="titulo">Los seleccionados</h2>
+        <div id="destacados-simple"></div>
+        <a href="#listaProductos" class="irAtodo">Descúbrelos todos acá</a>
+    </section>
+
+    <!-- Carrusel Dulces -->
+    <section id="seccionDulce">
+        <img class="destacada" src="/img/nav/dulces.webp" alt="Dulces"
+            onerror="this.src='https://placehold.co/50x50?text=Dulces'">
+        <h2 class="titulo">¿Algo dulce?</h2>
+        <div id="destacadoDulces" class="owl-carousel owl-theme"></div>
+        <a href="#listaProductos" class="irAtodo">Tenemos muchas tortas</a>
+    </section>
+
+    <!-- Carrusel Salados -->
+    <section id="seccionSalado">
+        <img class="destacada" src="/img/nav/salados.webp" alt="Salados"
+            onerror="this.src='https://placehold.co/50x50?text=Salados'">
+        <h2 class="titulo">Prefieres salado</h2>
+        <div id="destacadoSalados" class="owl-carousel owl-theme"></div>
+        <a href="#listaProductos" class="irAtodo">Más salados acá</a>
+    </section>
+
+    <!-- Lista completa de productos (Accordion) -->
+    <section id="listaProductos">
+        <h2 class="titulo">Carta completa</h2>
+        <ul class="accordion">
+            <li>
+                <h2 class="accordion-trigger">Muchos cafés <p class="masMenos">+</p>
+                </h2>
+                <div id="listaCafe" class="accordion-content"></div>
+            </li>
+
+            <li>
+                <h2 class="accordion-trigger">Los mejores té <p class="masMenos">+</p>
+                </h2>
+                <div id="listaTe" class="accordion-content"></div>
+            </li>
+
+            <li>
+                <h2 class="accordion-trigger">Otros líquidos <p class="masMenos">+</p>
+                </h2>
+                <div id="otrosLiquidos" class="accordion-content"></div>
+            </li>
+
+            <li>
+                <h2 class="accordion-trigger">Todo lo dulce <p class="masMenos">+</p>
+                </h2>
+                <div id="listaDulces" class="accordion-content"></div>
+            </li>
+
+            <li>
+                <h2 class="accordion-trigger">Más salados <p class="masMenos">+</p>
+                </h2>
+                <div id="listaSalados" class="accordion-content"></div>
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        <a href="https://www.instagram.com/cafeteria_sabores_y_aromas" target="_blank" rel="noopener">
+            <img src="https://freesvg.org/img/new-instagram-logo-glyph.png" alt="Instagram">
+            <p>Síguenos en Instagram</p>
+        </a>
+    </footer>
+
+    <!-- Dependencias JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- Script cliente para poblar la vista consumiendo el JSON -->
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
